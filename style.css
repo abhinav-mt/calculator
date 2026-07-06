@@ -23,7 +23,7 @@ body::before {
     position: absolute;
     width: 300px;
     height: 300px;
-    background: #00FFFF;
+    background: #0606ff;
     border-radius: 50%;
     top: 50%;
     left: 50%;
@@ -38,7 +38,7 @@ body::after {
     position: absolute;
     width: 350px;
     height: 350px;
-    background: #ff4500;
+    background: #e07751;
     border-radius: 50%;
     bottom: 50%;
     right: 50%;
@@ -152,12 +152,12 @@ body::after {
 
 .btn.action:hover {
     background: rgba(255, 71, 87, 0.15);
-    box-shadow: 0 0 15px rgba(255, 71, 87, 0.3);
+    box-shadow: 0 0 15px rgba(36, 4, 7, 0.3);
 }
 
 .btn.equal {
     grid-column: span 2;
-    background: linear-gradient(135deg, #ff6b00, #ff8c00);
+    background: linear-gradient(135deg, #913f04, #ff8c00);
     color: #121212;
     font-weight: 600;
     font-size: 1.8rem;
